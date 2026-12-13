@@ -1,2 +1,1 @@
-// export const url = "http://72a4-203-115-6-147.ngrok.io";
-export const url = "https://sentinic-1.herokuapp.com";
+export const url = process.env.REACT_APP_API_URL || "http://localhost:5000";
